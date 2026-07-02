@@ -1,0 +1,71 @@
+[Thu Jul  2 20:29:52 2026] PHP 8.3.6 Development Server (http://localhost:8000) started
+[Thu Jul  2 20:33:49 2026] [::1]:36052 Accepted
+[Thu Jul  2 20:33:49 2026] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /app/db.php:2
+Stack trace:
+#0 /app/db.php(2): mysqli_connect()
+#1 /app/erp/includes/db_connect.php(3): include_once('...')
+#2 /app/erp/index.php(2): include('...')
+#3 {main}
+  thrown in /app/db.php on line 2
+[Thu Jul  2 20:33:49 2026] [::1]:36052 [500]: GET /erp/index.php - Uncaught mysqli_sql_exception: No such file or directory in /app/db.php:2
+Stack trace:
+#0 /app/db.php(2): mysqli_connect()
+#1 /app/erp/includes/db_connect.php(3): include_once('...')
+#2 /app/erp/index.php(2): include('...')
+#3 {main}
+  thrown in /app/db.php on line 2
+[Thu Jul  2 20:33:49 2026] [::1]:36052 Closing
+[Thu Jul  2 20:35:06 2026] [::1]:58268 Accepted
+[Thu Jul  2 20:35:06 2026] [::1]:58268 [200]: GET /erp/index.php
+[Thu Jul  2 20:35:06 2026] [::1]:58268 Closing
+[Thu Jul  2 20:35:06 2026] [::1]:58280 Accepted
+[Thu Jul  2 20:35:06 2026] [::1]:58280 [200]: GET /font-awesome/css/font-awesome.min.css
+[Thu Jul  2 20:35:06 2026] [::1]:58280 Closing
+[Thu Jul  2 20:35:06 2026] [::1]:58292 Accepted
+[Thu Jul  2 20:35:06 2026] [::1]:58292 [200]: GET /font-awesome/fonts/fontawesome-webfont.woff2?v=4.6.3
+[Thu Jul  2 20:35:06 2026] [::1]:58292 Closing
+[Thu Jul  2 20:35:07 2026] [::1]:58298 Accepted
+[Thu Jul  2 20:35:07 2026] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /app/erp/clients.php:27
+Stack trace:
+#0 /app/erp/clients.php(27): mysqli_query()
+#1 {main}
+  thrown in /app/erp/clients.php on line 27
+[Thu Jul  2 20:35:07 2026] [::1]:58298 [500]: GET /erp/clients.php - Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /app/erp/clients.php:27
+Stack trace:
+#0 /app/erp/clients.php(27): mysqli_query()
+#1 {main}
+  thrown in /app/erp/clients.php on line 27
+[Thu Jul  2 20:35:07 2026] [::1]:58298 Closing
+[Thu Jul  2 20:35:07 2026] [::1]:58304 Accepted
+[Thu Jul  2 20:35:07 2026] [::1]:58304 [200]: GET /font-awesome/css/font-awesome.min.css
+[Thu Jul  2 20:35:07 2026] [::1]:58304 Closing
+[Thu Jul  2 20:35:07 2026] [::1]:58308 Accepted
+[Thu Jul  2 20:35:07 2026] [::1]:58308 [200]: GET /font-awesome/fonts/fontawesome-webfont.woff2?v=4.6.3
+[Thu Jul  2 20:35:07 2026] [::1]:58308 Closing
+[Thu Jul  2 20:35:08 2026] [::1]:53688 Accepted
+[Thu Jul  2 20:35:08 2026] [::1]:53688 [200]: GET /erp/add_client.php
+[Thu Jul  2 20:35:08 2026] [::1]:53688 Closing
+[Thu Jul  2 20:35:08 2026] [::1]:53700 Accepted
+[Thu Jul  2 20:35:08 2026] [::1]:53700 [200]: GET /font-awesome/css/font-awesome.min.css
+[Thu Jul  2 20:35:08 2026] [::1]:53700 Closing
+[Thu Jul  2 20:35:08 2026] [::1]:53702 Accepted
+[Thu Jul  2 20:35:08 2026] [::1]:53702 [200]: GET /font-awesome/fonts/fontawesome-webfont.woff2?v=4.6.3
+[Thu Jul  2 20:35:08 2026] [::1]:53702 Closing
+[Thu Jul  2 20:35:09 2026] [::1]:53714 Accepted
+[Thu Jul  2 20:35:09 2026] [::1]:53714 [200]: GET /erp/savings.php
+[Thu Jul  2 20:35:09 2026] [::1]:53714 Closing
+[Thu Jul  2 20:35:09 2026] [::1]:53720 Accepted
+[Thu Jul  2 20:35:09 2026] [::1]:53720 [200]: GET /font-awesome/css/font-awesome.min.css
+[Thu Jul  2 20:35:09 2026] [::1]:53720 Closing
+[Thu Jul  2 20:35:09 2026] [::1]:53734 Accepted
+[Thu Jul  2 20:35:09 2026] [::1]:53734 [200]: GET /font-awesome/fonts/fontawesome-webfont.woff2?v=4.6.3
+[Thu Jul  2 20:35:09 2026] [::1]:53734 Closing
+[Thu Jul  2 20:35:11 2026] [::1]:53744 Accepted
+[Thu Jul  2 20:35:11 2026] [::1]:53744 [200]: GET /erp/loans.php
+[Thu Jul  2 20:35:11 2026] [::1]:53744 Closing
+[Thu Jul  2 20:35:11 2026] [::1]:53754 Accepted
+[Thu Jul  2 20:35:11 2026] [::1]:53754 [200]: GET /font-awesome/css/font-awesome.min.css
+[Thu Jul  2 20:35:11 2026] [::1]:53754 Closing
+[Thu Jul  2 20:35:11 2026] [::1]:53762 Accepted
+[Thu Jul  2 20:35:11 2026] [::1]:53762 [200]: GET /font-awesome/fonts/fontawesome-webfont.woff2?v=4.6.3
+[Thu Jul  2 20:35:11 2026] [::1]:53762 Closing

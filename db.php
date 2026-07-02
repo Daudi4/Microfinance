@@ -1,7 +1,4 @@
 <?php
-$conn = mysqli_connect("localhost","root","","harbumfi");
-if (mysqli_connect_errno())
-  {
-  echo "Failed to connect to MySQL: " . mysqli_connect_error();
-  }
+@mysqli_report(MYSQLI_REPORT_OFF);
+$conn = @mysqli_connect("localhost","root","","harbumfi");
 ?>
